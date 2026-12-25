@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
-<title>Financial Literacy and Investing for Teens — Module 01: Understanding Money</title>
+<title>Financial Literacy and Investing for Teens — Learn. Save. Invest.</title>
 <style>
   :root{
     --navy:#142D42; --navy-2:#1D3E5A; --green:#548E76; --green-dark:#3E6E5B;
@@ -802,6 +802,134 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
   #view-module-01-review .m01r-topbar{position:static;box-shadow:none;}
   #view-module-01-review .m01r-topbar-in{justify-content:flex-start;}
 
+  /* ---------- Lesson 02.01 components (scoped; prefix l0201-) ---------- */
+  #view-lesson-02-01{--navy2:#1D3E5A;--dgreen:#3E6E5B;--sec:#4A5B68;--text:#243746;--line:#DCE3E0;--soft:#EAF1EE;--softblue:#E8F0F7;--softgold:#F6EEDD;--red:#B94A48;--white:#fff;--radius:18px;}
+  #view-lesson-02-01 h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;margin:0 0 14px;letter-spacing:-.01em;}
+  #view-lesson-02-01 h2{font-size:clamp(28px,4.2vw,42px);line-height:1.15;margin:0 0 12px;}
+  #view-lesson-02-01 h3{font-size:19px;margin:0 0 8px;}
+  #view-lesson-02-01 .lead{font-size:clamp(17px,2.2vw,20px);color:var(--sec);max-width:780px;margin:0 0 22px;}
+  #view-lesson-02-01 .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 3px 14px rgba(20,45,66,.05);}
+  #view-lesson-02-01 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  #view-lesson-02-01 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  #view-lesson-02-01 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+  @media(max-width:900px){#view-lesson-02-01 .grid4{grid-template-columns:1fr 1fr;}#view-lesson-02-01 .grid3{grid-template-columns:1fr;}}
+  @media(max-width:640px){#view-lesson-02-01 .grid2,#view-lesson-02-01 .grid4{grid-template-columns:1fr;}#view-lesson-02-01 .card{padding:18px;}}
+  #view-lesson-02-01 .takeaway{margin-top:20px;background:var(--navy);color:#fff;border:none;border-radius:var(--radius);padding:18px 22px;display:flex;gap:14px;align-items:flex-start;}
+  #view-lesson-02-01 .takeaway .tk-label{flex:0 0 auto;background:var(--gold);color:#fff;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:5px 12px;margin-top:2px;}
+  #view-lesson-02-01 .takeaway p{margin:0;font-size:17px;font-weight:600;color:#fff;}
+  #view-lesson-02-01 .note{background:var(--softgold);border:1px solid #E4D3AC;border-radius:14px;padding:16px 18px;}
+  #view-lesson-02-01 .note-blue{background:var(--softblue);border-color:#C4D8EA;}
+  #view-lesson-02-01 .formula{font-size:clamp(19px,3vw,26px);font-weight:800;color:var(--navy);text-align:center;background:var(--soft);border-radius:14px;padding:16px;margin:18px 0;}
+  #view-lesson-02-01 .calc-line{font-size:clamp(20px,3.4vw,30px);font-weight:800;color:var(--navy);text-align:center;margin:14px 0 4px;}
+  #view-lesson-02-01 .calc-line .eq{color:var(--dgreen);}
+  #view-lesson-02-01 ul.tight{margin:8px 0;padding-left:20px;}
+  #view-lesson-02-01 ul.tight li{margin:5px 0;}
+  #view-lesson-02-01 .small{font-size:13.5px;color:var(--sec);}
+  #view-lesson-02-01 .icon-badge{width:52px;height:52px;border-radius:14px;background:var(--soft);display:flex;align-items:center;justify-content:center;margin-bottom:12px;}
+  #view-lesson-02-01 .icon-badge svg{width:30px;height:30px;}
+  #view-lesson-02-01 .tag{display:inline-block;background:var(--soft);color:var(--dgreen);font-weight:700;font-size:12.5px;border-radius:999px;padding:4px 11px;}
+  #view-lesson-02-01 .l0201-cover{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;}
+  @media(max-width:860px){#view-lesson-02-01 .l0201-cover{grid-template-columns:1fr;}}
+  #view-lesson-02-01 .l0201-tagline{font-weight:800;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:14px;margin:14px 0 0;}
+  #view-lesson-02-01 .cover-meta{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0;}
+  #view-lesson-02-01 .cover-meta span{background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:600;color:var(--sec);}
+  #view-lesson-02-01 .btn-primary{background:var(--dgreen);color:#fff;border:none;border-radius:999px;padding:13px 28px;font-weight:800;font-size:16px;min-height:48px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;}
+  #view-lesson-02-01 .btn-primary:hover{background:var(--green);}
+  #view-lesson-02-01 .quote{font-size:18px;font-style:italic;color:var(--navy2);border-left:4px solid var(--gold);padding-left:16px;margin:20px 0;}
+  #view-lesson-02-01 .profile-head{display:flex;gap:16px;align-items:center;margin-bottom:10px;}
+  #view-lesson-02-01 .avatar{flex:0 0 auto;width:84px;height:84px;border-radius:50%;overflow:hidden;background:var(--softblue);}
+  #view-lesson-02-01 .avatar svg{width:100%;height:100%;display:block;}
+  #view-lesson-02-01 .profile h3{font-size:23px;margin:0;}
+  #view-lesson-02-01 .profile .role{color:var(--dgreen);font-weight:700;margin:2px 0 0;}
+  #view-lesson-02-01 .think{margin-top:20px;background:var(--softblue);border-radius:var(--radius);padding:20px 22px;text-align:center;}
+  #view-lesson-02-01 .think p{font-size:19px;font-weight:700;color:var(--navy);margin:0 0 8px;}
+  #view-lesson-02-01 table{width:100%;border-collapse:collapse;background:#fff;font-size:15px;}
+  #view-lesson-02-01 th,#view-lesson-02-01 td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);}
+  #view-lesson-02-01 th{background:var(--navy);color:#fff;}
+  #view-lesson-02-01 tr:last-child td{border-bottom:none;}
+  #view-lesson-02-01 .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:18px;}
+  @media(max-width:560px){#view-lesson-02-01 th,#view-lesson-02-01 td{padding:8px 5px;font-size:12.5px;}
+  #view-lesson-02-01 .l0201-stability-table,#view-lesson-02-01 .l0201-stability-table tbody,#view-lesson-02-01 .l0201-stability-table tr{display:block;width:100%;}
+  #view-lesson-02-01 .l0201-stability-table thead{display:none;}
+  #view-lesson-02-01 .l0201-stability-table th[scope=row]{display:block;text-align:left;padding:10px 14px;}
+  #view-lesson-02-01 .l0201-stability-table td{display:flex;justify-content:space-between;gap:14px;padding:8px 14px;font-size:14px;}
+  #view-lesson-02-01 .l0201-stability-table td::before{content:attr(data-label);font-weight:700;color:var(--sec);}}
+  #view-lesson-02-01 .flow{display:flex;align-items:stretch;gap:12px;flex-wrap:wrap;margin:20px 0;}
+  #view-lesson-02-01 .flow-box{flex:1 1 160px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:18px;text-align:center;}
+  #view-lesson-02-01 .flow-box .fb-label{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sec);}
+  #view-lesson-02-01 .flow-box .fb-amt{font-size:34px;font-weight:800;color:var(--navy);margin:4px 0;}
+  #view-lesson-02-01 .flow-box.highlight{border-color:var(--green);background:var(--soft);}
+  #view-lesson-02-01 .flow-box.minus{border-color:#E4D3AC;background:var(--softgold);}
+  #view-lesson-02-01 .flow-op{align-self:center;font-size:30px;font-weight:800;color:var(--gold);}
+  #view-lesson-02-01 .pathway{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:20px 0;}
+  #view-lesson-02-01 .path-step{flex:1 1 130px;background:var(--navy);color:#fff;border-radius:14px;padding:16px 10px;text-align:center;font-weight:800;font-size:15.5px;}
+  #view-lesson-02-01 .path-step:last-child{background:var(--dgreen);}
+  #view-lesson-02-01 .path-arrow{color:var(--gold);font-weight:800;font-size:20px;}
+  @media(max-width:640px){#view-lesson-02-01 .path-arrow{transform:rotate(90deg);}#view-lesson-02-01 .pathway{flex-direction:column;align-items:stretch;}#view-lesson-02-01 .path-step{flex:none;}}
+  #view-lesson-02-01 .breakdown{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:8px 22px;}
+  #view-lesson-02-01 .brow{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line);font-size:16.5px;}
+  #view-lesson-02-01 .brow:last-child{border-bottom:none;}
+  #view-lesson-02-01 .brow.total{font-weight:800;color:var(--navy);font-size:19px;border-top:2px solid var(--navy);}
+  #view-lesson-02-01 .brow .amt{font-variant-numeric:tabular-nums;white-space:nowrap;}
+  #view-lesson-02-01 .barchart{display:flex;align-items:flex-end;gap:clamp(10px,4vw,44px);height:240px;padding:26px 10px 0;border-bottom:3px solid var(--line);margin-top:10px;}
+  #view-lesson-02-01 .bar-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;}
+  #view-lesson-02-01 .bar-val{font-weight:800;color:var(--navy);margin-bottom:6px;font-size:15px;}
+  #view-lesson-02-01 .bar{width:min(74px,80%);background:var(--green);border-radius:10px 10px 0 0;}
+  #view-lesson-02-01 .bar-labels{display:flex;gap:clamp(10px,4vw,44px);padding:8px 10px 0;}
+  #view-lesson-02-01 .bar-labels span{flex:1;text-align:center;font-size:13.5px;color:var(--sec);font-weight:600;}
+  #view-lesson-02-01 .stackbar{display:flex;height:44px;border-radius:12px;overflow:hidden;margin:16px 0 10px;font-size:13px;font-weight:800;color:#fff;}
+  #view-lesson-02-01 .stackbar div{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap;}
+  #view-lesson-02-01 .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--sec);}
+  #view-lesson-02-01 .legend i{display:inline-block;width:13px;height:13px;border-radius:4px;margin-right:6px;vertical-align:-1px;}
+  #view-lesson-02-01 .stub{background:#fff;border:2px solid var(--navy);border-radius:16px;overflow:hidden;}
+  #view-lesson-02-01 .stub-head{background:var(--navy);color:#fff;padding:16px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+  #view-lesson-02-01 .stub-head strong{font-size:17px;}
+  #view-lesson-02-01 .stub-body{padding:16px 20px;}
+  #view-lesson-02-01 .stub-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;margin-bottom:12px;font-size:15px;}
+  #view-lesson-02-01 .stub-grid b{color:var(--navy);}
+  #view-lesson-02-01 .stub h4{margin:14px 0 4px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--dgreen);}
+  #view-lesson-02-01 details.term{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-bottom:12px;}
+  #view-lesson-02-01 details.term summary{cursor:pointer;font-weight:800;color:var(--navy);padding:12px 0;min-height:44px;display:flex;align-items:center;}
+  #view-lesson-02-01 details.term p{margin:0 0 14px;color:var(--sec);}
+  #view-lesson-02-01 .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  @media(max-width:860px){#view-lesson-02-01 .calc-grid{grid-template-columns:1fr;}}
+  #view-lesson-02-01 .ctl{margin-bottom:22px;}
+  #view-lesson-02-01 .ctl label{font-weight:800;color:var(--navy);display:block;margin-bottom:8px;}
+  #view-lesson-02-01 .ctl-row{display:flex;gap:12px;align-items:center;}
+  #view-lesson-02-01 .ctl-row input[type=range]{flex:1;accent-color:var(--dgreen);height:36px;min-width:0;}
+  #view-lesson-02-01 .ctl-row .numwrap{display:flex;align-items:center;gap:4px;background:var(--cream);border:1.5px solid var(--line);border-radius:10px;padding:2px 10px;}
+  #view-lesson-02-01 .ctl-row input[type=number]{width:74px;border:none;background:transparent;font-weight:800;color:var(--navy);font-size:16px;min-height:38px;text-align:right;}
+  #view-lesson-02-01 .ctl-row input[type=number]:focus{outline:none;}
+  #view-lesson-02-01 .ctl-row .numwrap:focus-within{outline:3px solid var(--gold);outline-offset:1px;}
+  #view-lesson-02-01 .ctl .range-note{font-size:12.5px;color:var(--sec);display:flex;justify-content:space-between;margin-top:2px;}
+  #view-lesson-02-01 .preset-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;}
+  #view-lesson-02-01 .preset{background:#fff;border:2px solid var(--green);color:var(--dgreen);border-radius:14px;padding:10px 16px;font-weight:800;text-align:left;min-height:48px;cursor:pointer;font:inherit;}
+  #view-lesson-02-01 .preset small{display:block;font-weight:600;color:var(--sec);font-size:12.5px;}
+  #view-lesson-02-01 .preset:hover{background:var(--soft);}
+  #view-lesson-02-01 .result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px;}
+  @media(max-width:560px){#view-lesson-02-01 .result-grid{grid-template-columns:1fr;}}
+  #view-lesson-02-01 .result-box{background:var(--navy);color:#fff;border-radius:16px;padding:16px;text-align:center;}
+  #view-lesson-02-01 .result-box .r-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#BFD2E2;}
+  #view-lesson-02-01 .result-box .r-amt{font-size:clamp(22px,3vw,29px);font-weight:800;margin-top:4px;font-variant-numeric:tabular-nums;}
+  #view-lesson-02-01 .result-box.annual{background:var(--dgreen);}
+  #view-lesson-02-01 .cbar-row{margin-bottom:14px;}
+  #view-lesson-02-01 .cbar-row .cbar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-weight:700;color:var(--navy);margin-bottom:5px;flex-wrap:wrap;}
+  #view-lesson-02-01 .cbar-track{background:var(--soft);border-radius:999px;height:26px;overflow:hidden;}
+  #view-lesson-02-01 .cbar-fill{height:100%;background:var(--blue);border-radius:999px;transition:width .3s ease;min-width:4px;}
+  #view-lesson-02-01 .cbar-fill.more{background:var(--gold);}
+  #view-lesson-02-01 .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px;}
+  @media(max-width:860px){#view-lesson-02-01 .review-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:540px){#view-lesson-02-01 .review-grid{grid-template-columns:1fr;}}
+  #view-lesson-02-01 .review-card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--green);border-radius:14px;padding:16px;}
+  #view-lesson-02-01 .review-card h3{font-size:16.5px;}
+  #view-lesson-02-01 .review-card p{margin:0;color:var(--sec);font-size:14.5px;}
+  #view-lesson-02-01 .score-hero{background:var(--navy);color:#fff;border:none;}
+  #view-lesson-02-01 .score-msg h3{color:#fff;}
+  #view-lesson-02-01 .score-msg p{color:#DCE7F0;}
+  #view-lesson-02-01 .l0201-next .kicker{background:transparent;padding:0;}
+  #view-lesson-02-01 .refs{border-top:none;padding-top:0;margin-top:0;}
+  @media (prefers-reduced-motion: reduce){#view-lesson-02-01 .cbar-fill{transition:none;}}
+
 </style>
 </head>
 <body>
@@ -810,7 +938,7 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
   <div class="topbar-inner">
     <div class="brand">
       <div class="course">Financial Literacy and Investing for Teens</div>
-      <div class="where" id="whereLine">Course Home <span>· Module 01 — Understanding Money</span></div>
+      <div class="where" id="whereLine">Course Home <span>· Modules 01–02</span></div>
     </div>
     <div class="top-actions">
       <button class="tbtn" id="homeBtn" type="button" hidden>
@@ -879,12 +1007,30 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
     </article>
   </div>
 
+
+  <div class="module-head">
+    <h2>Module 02 — Managing Your Money</h2>
+    <p>Beginner — Progressive · Now starting</p>
+  </div>
+
+  <div class="lesson-list" id="lessonList02"><!-- Module 02 lesson cards are built from the course data in the script below. --></div>
+
+  <div class="lesson-list">
+    <article class="lesson-card soon" aria-label="Lesson 02.02, Where Does Your Money Go, coming soon">
+      <div class="lc-num" aria-hidden="true"><span class="small">Lesson</span><span class="big">02.02</span></div>
+      <div class="lc-body"><h3>Lesson 02.02 — Where Does Your Money Go?</h3>
+      <p class="lc-blurb">You have learned where money comes from. Next, discover where it goes and how everyday spending affects your financial future.</p>
+      </div>
+      <div class="lc-action"><span class="status-pill soon">Coming Soon</span></div>
+    </article>
+  </div>
+
   <section class="roadmap" aria-label="Course roadmap">
     <h2>The Full Course</h2>
-    <p>Nine modules in total. Module 01 is available now — the rest will be added as they are completed.</p>
+    <p>Nine modules in total. Module 01 and the first lesson of Module 02 are available now — the rest will be added as they are completed.</p>
     <ol>
-      <li class="current">Module 01 — Understanding Money <span>· In progress</span></li>
-      <li>Module 02 — Managing Your Money <span>· Coming later</span></li>
+      <li>Module 01 — Understanding Money <span>· Available</span></li>
+      <li class="current">Module 02 — Managing Your Money <span>· In progress</span></li>
       <li>Module 03 — Banking and Interest <span>· Coming later</span></li>
       <li>Module 04 — Credit and Debt <span>· Coming later</span></li>
       <li>Module 05 — Introduction to Investing <span>· Coming later</span></li>
@@ -7315,8 +7461,685 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
     <span class="jt"><small>Previous Lesson · 01.10</small>What Is the Difference Between Money and Wealth?</span>
   </button>
+  <button class="jump-btn" type="button" data-open-lesson="lesson-02-01">
+    <span class="jt"><small>Next Lesson · 02.01</small>Where Does Your Money Come From?</span>
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </button>
+</div>
+</div>
+
+
+<!-- ================= LESSON 02.01 ================= -->
+<div class="lesson-view" id="view-lesson-02-01" hidden>
+<main class="stage">
+
+<section class="slide" data-title="Cover" aria-label="Slide 1: Cover">
+  <div class="l0201-cover">
+    <div>
+      <p class="kicker">Financial Literacy and Investing for Teens</p>
+      <p style="margin:0 0 6px;font-weight:700;color:var(--sec)">Module 02 — Managing Your Money · Lesson 02.01</p>
+      <h1>Where Does Your Money Come From?</h1>
+      <p class="lead" style="margin-bottom:8px">Understanding how people earn money and what they actually get to keep.</p>
+      <p class="quote">“Before you can manage your money, you need to understand where it comes from.”</p>
+      <p class="l0201-tagline">Learn. Save. Invest.</p>
+      <div class="cover-meta"><span>⏱ Estimated time: 15–20 minutes</span><span>15 slides</span><span>Interactive calculator</span><span>5-question check</span></div>
+      <button class="btn btn-primary no-print" type="button" id="l0201-startBtn" data-goto="2">Start Lesson →</button>
+    </div>
+    <div>
+      <svg viewBox="0 0 520 420" role="img" aria-label="Illustration of four income sources — a part-time job, freelance laptop work, a savings account earning interest, and a small business — flowing into a wallet" style="width:100%;height:auto">
+        <defs><marker id="l0201-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B18B48"/></marker></defs>
+        <!-- source cards -->
+        <g font-size="14" font-weight="700" fill="#243746" text-anchor="middle">
+          <rect x="10" y="14" width="140" height="104" rx="16" fill="#E8F0F7"/>
+          <circle cx="80" cy="52" r="20" fill="#F2C49B"/><path d="M52 96q28-30 56 0z" fill="#2E6FA7"/><path d="M60 44q20-22 40 0l-4-14q-16-10-32 0z" fill="#142D42"/>
+          <text x="80" y="112">Part-time job</text>
+          <rect x="370" y="14" width="140" height="104" rx="16" fill="#EAF1EE"/>
+          <rect x="408" y="34" width="64" height="44" rx="6" fill="#142D42"/><rect x="414" y="40" width="52" height="32" rx="3" fill="#BFD2E2"/><path d="M400 84h80l6 10H394z" fill="#548E76"/>
+          <text x="440" y="112">Freelance work</text>
+          <rect x="10" y="286" width="140" height="104" rx="16" fill="#F6EEDD"/>
+          <path d="M45 326l35-26 35 26z" fill="#B18B48"/><rect x="52" y="326" width="10" height="28" fill="#B18B48"/><rect x="75" y="326" width="10" height="28" fill="#B18B48"/><rect x="98" y="326" width="10" height="28" fill="#B18B48"/><rect x="42" y="356" width="76" height="7" fill="#8A6A33"/>
+          <text x="80" y="112" dy="272">Savings interest</text>
+          <rect x="370" y="286" width="140" height="104" rx="16" fill="#EAF1EE"/>
+          <path d="M404 322l8-18h56l8 18z" fill="#548E76"/><rect x="408" y="322" width="64" height="40" fill="#fff" stroke="#548E76" stroke-width="3"/><rect x="430" y="336" width="20" height="26" fill="#B18B48"/>
+          <text x="440" y="384">Small business</text>
+        </g>
+        <!-- flow arrows -->
+        <g stroke="#B18B48" stroke-width="3.5" fill="none" stroke-dasharray="7 6">
+          <path d="M152 78 Q 205 110 218 158" marker-end="url(#l0201-arr)"/>
+          <path d="M368 78 Q 315 110 302 158" marker-end="url(#l0201-arr)"/>
+          <path d="M152 330 Q 205 300 218 262" marker-end="url(#l0201-arr)"/>
+          <path d="M368 330 Q 315 300 302 262" marker-end="url(#l0201-arr)"/>
+        </g>
+        <!-- wallet -->
+        <g>
+          <circle cx="260" cy="210" r="86" fill="#142D42"/>
+          <circle cx="260" cy="210" r="86" fill="none" stroke="#B18B48" stroke-width="4" stroke-dasharray="4 8"/>
+          <rect x="196" y="176" width="128" height="82" rx="16" fill="#3E6E5B"/>
+          <rect x="196" y="176" width="128" height="82" rx="16" fill="none" stroke="#2C5243" stroke-width="3"/>
+          <path d="M212 176q6-26 34-26h52v26z" fill="#548E76"/>
+          <rect x="282" y="202" width="42" height="30" rx="9" fill="#2C5243"/>
+          <circle cx="298" cy="217" r="7" fill="#B18B48"/>
+          <text x="260" y="281" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">Your money</text>
+        </g>
+        <g font-size="17" font-weight="800" fill="#B18B48"><text x="182" y="128">$</text><text x="332" y="128">$</text><text x="182" y="308">$</text><text x="332" y="308">$</text></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="How Do People Earn Money?" aria-label="Slide 2: Two students, two different incomes">
+  <p class="kicker">Two Students, Two Different Incomes</p>
+  <h2>How Do People Earn Money?</h2>
+  <p class="lead">Meet two fictional Canadian high school students. This week, each of them receives $180 — but in very different ways.</p>
+  <div class="grid2">
+    <article class="card profile">
+      <div class="profile-head">
+        <div class="avatar"><svg viewBox="0 0 100 100" role="img" aria-label="Illustration of Emma"><rect width="100" height="100" fill="#E8F0F7"/><circle cx="50" cy="42" r="19" fill="#F2C49B"/><path d="M28 42q-2-26 22-26t22 26q0 20-8 26l-4-24q-10-8-20 0l-4 24q-8-6-8-26z" fill="#6B4226"/><path d="M22 100q4-30 28-30t28 30z" fill="#2E6FA7"/><rect x="38" y="74" width="24" height="26" rx="4" fill="#F5F3ED"/><circle cx="43" cy="42" r="2.4" fill="#243746"/><circle cx="57" cy="42" r="2.4" fill="#243746"/><path d="M43 52q7 6 14 0" stroke="#243746" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div>
+        <div><h3>Emma</h3><p class="role">Part-time café employee</p></div>
+      </div>
+      <ul class="tight">
+        <li>Works at a café</li>
+        <li>Earns <b>$18 per hour</b></li>
+        <li>Works <b>10 hours</b> per week</li>
+        <li>Earns <b>$180</b> in weekly gross pay</li>
+      </ul>
+      <p class="calc-line">$18 × 10 hours <span class="eq">= $180</span></p>
+      <p class="small" style="text-align:center">Emma is paid for her <b>working hours</b>.</p>
+    </article>
+    <article class="card profile">
+      <div class="profile-head">
+        <div class="avatar"><svg viewBox="0 0 100 100" role="img" aria-label="Illustration of Alex"><rect width="100" height="100" fill="#EAF1EE"/><circle cx="50" cy="42" r="19" fill="#8D5A3B"/><path d="M31 40q0-22 19-22t19 22q-9-12-19-12t-19 12z" fill="#1E1E24"/><path d="M22 100q4-30 28-30t28 30z" fill="#548E76"/><rect x="36" y="72" width="28" height="20" rx="3" fill="#142D42"/><rect x="39" y="75" width="22" height="14" rx="2" fill="#BFD2E2"/><circle cx="43" cy="42" r="2.4" fill="#1E1E24"/><circle cx="57" cy="42" r="2.4" fill="#1E1E24"/><path d="M43 52q7 6 14 0" stroke="#1E1E24" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div>
+        <div><h3>Alex</h3><p class="role">Freelance designer</p></div>
+      </div>
+      <ul class="tight">
+        <li>Designs posters and digital artwork</li>
+        <li>Completes <b>three projects</b> this week</li>
+        <li>Charges <b>$60 per project</b></li>
+        <li>Receives <b>$180</b> in business revenue — and may have business expenses</li>
+      </ul>
+      <p class="calc-line">$60 × 3 projects <span class="eq">= $180</span></p>
+      <p class="small" style="text-align:center">Alex is paid for <b>completed projects</b>.</p>
+    </article>
+  </div>
+  <div class="think">
+    <p>Both receive $180 this week. Does that mean they earn money in the same way?</p>
+    <span style="color:var(--sec)">No. Emma is paid for her working hours. Alex is paid for completed projects and may need to cover business expenses before knowing what he actually keeps.</span>
+  </div>
+  <p class="small" style="margin-top:14px">All amounts in this lesson are illustrative.</p>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>People can receive the same amount of money through very different income sources.</p></div>
+</section>
+
+<section class="slide" data-title="What Is Income?" aria-label="Slide 3: What is income">
+  <p class="kicker">The Basics</p>
+  <h2>What Is Income?</h2>
+  <div class="formula" style="text-align:left;font-size:clamp(18px,2.6vw,23px)">Income is money a person receives from work, business activities, investments, or other sources.</div>
+  <div class="grid4">
+    <article class="card">
+      <div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Briefcase icon"><rect x="6" y="16" width="36" height="24" rx="5" fill="#2E6FA7"/><rect x="17" y="8" width="14" height="10" rx="4" fill="none" stroke="#142D42" stroke-width="3.5"/><rect x="6" y="25" width="36" height="5" fill="#142D42"/><rect x="20" y="23" width="8" height="8" rx="2" fill="#B18B48"/></svg></div>
+      <h3>1. Employment Income</h3>
+      <p>Money earned by working for an employer.</p>
+      <p class="small"><b>Examples:</b> hourly wages, salary, tips, and bonuses.</p>
+    </article>
+    <article class="card">
+      <div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Laptop icon"><rect x="9" y="10" width="30" height="22" rx="3" fill="#142D42"/><rect x="13" y="14" width="22" height="14" rx="2" fill="#BFD2E2"/><path d="M5 38h38l-4-6H9z" fill="#548E76"/></svg></div>
+      <h3>2. Self-Employment Income</h3>
+      <p>Money earned by operating your own business or providing services independently.</p>
+      <p class="small"><b>Examples:</b> tutoring, graphic design, photography, and lawn care.</p>
+      <p class="small">Remember: business <b>revenue</b> is not necessarily the same as business <b>profit</b>.</p>
+    </article>
+    <article class="card">
+      <div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Growth chart icon"><path d="M8 40V8" stroke="#142D42" stroke-width="3.5" stroke-linecap="round"/><path d="M8 40h34" stroke="#142D42" stroke-width="3.5" stroke-linecap="round"/><path d="M13 33l9-9 6 5 11-13" stroke="#548E76" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 16h8v8" stroke="#B18B48" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>3. Investment Income</h3>
+      <p>Money received from certain investments.</p>
+      <p class="small"><b>Examples:</b> interest and dividends.</p>
+      <p class="small">Selling an investment for more than its purchase cost may also create a <b>capital gain</b>.</p>
+    </article>
+    <article class="card">
+      <div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Shield icon"><path d="M24 5l15 6v12c0 10-6.5 16.5-15 20C15.5 39.5 9 33 9 23V11z" fill="#B18B48"/><path d="M17 24l5 5 9-10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>4. Other Income &amp; Support</h3>
+      <p>Payments from other sources.</p>
+      <p class="small"><b>Examples:</b> certain pensions, government benefits, and financial support.</p>
+      <p class="small">Different types of payments may receive different tax treatment.</p>
+    </article>
+  </div>
+  <div class="note" style="margin-top:20px">
+    <h3 style="color:#7A5C22">⚠ An important distinction</h3>
+    <p style="margin:6px 0"><b>Borrowed money is not income</b>, because it creates an obligation to repay it.</p>
+    <p style="margin:6px 0">Money transferred between your own bank accounts is also <b>not new income</b> — it was already your money.</p>
+  </div>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>Not all money entering your bank account is income.</p></div>
+</section>
+
+<section class="slide" data-title="Wages and Salary: What Is the Difference?" aria-label="Slide 4: Wages versus salary">
+  <p class="kicker">Employment Income</p>
+  <h2>Wages and Salary: What Is the Difference?</h2>
+  <p class="lead">Both are employment income — they are simply calculated in different ways.</p>
+  <div class="grid2">
+    <article class="card">
+      <span class="tag">Hourly Wages</span>
+      <h3 style="margin-top:10px">Paid by the hour</h3>
+      <ul class="tight">
+        <li>Pay is generally based on hours worked.</li>
+        <li>Earnings may change when working hours change.</li>
+        <li>Common in many part-time jobs.</li>
+      </ul>
+      <p class="calc-line" style="font-size:clamp(18px,2.8vw,24px)">$18/hour × 15 hours <span class="eq">= $270/week</span></p>
+    </article>
+    <article class="card">
+      <span class="tag" style="background:var(--softblue);color:var(--blue)">Salary</span>
+      <h3 style="margin-top:10px">Paid a set annual amount</h3>
+      <ul class="tight">
+        <li>Pay is generally expressed as an annual amount.</li>
+        <li>Usually distributed through regular pay periods.</li>
+        <li>Common in many professional and full-time positions.</li>
+      </ul>
+      <p class="calc-line" style="font-size:clamp(18px,2.8vw,24px)">$52,000 ÷ 26 pay periods <span class="eq">= $2,000</span></p>
+      <p class="small" style="text-align:center">gross pay per biweekly pay period</p>
+    </article>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Feature</th><th scope="col">Hourly Wages</th><th scope="col">Salary</th></tr></thead>
+      <tbody>
+        <tr><th scope="row" style="background:var(--cream);color:var(--navy)">Basis of Pay</th><td>Hours worked</td><td>Agreed salary</td></tr>
+        <tr><th scope="row" style="background:var(--cream);color:var(--navy)">Income Predictability</th><td>May vary</td><td>Often more predictable</td></tr>
+        <tr><th scope="row" style="background:var(--cream);color:var(--navy)">Common Example</th><td>Café employee</td><td>Office employee</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="margin-top:16px;color:var(--sec)">Salary arrangements and overtime rules can vary by employer and by province or territory. A salary does not guarantee employment, and hourly employees can also have stable income if their hours are consistent.</p>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>Wages and salary are different ways of calculating employment pay.</p></div>
+</section>
+
+<section class="slide" data-title="Understanding Self-Employment Income" aria-label="Slide 5: Working for yourself">
+  <p class="kicker">Working for Yourself</p>
+  <h2>Understanding Self-Employment Income</h2>
+  <p class="lead">Alex designs posters for local businesses. This month he completes <b>8 projects</b> at <b>$75 per project</b>. How much does he actually keep?</p>
+  <div class="grid2">
+    <div>
+      <div class="breakdown" aria-label="Alex's monthly business breakdown">
+        <div class="brow"><span>Business revenue<br><span class="small">8 projects × $75</span></span><span class="amt">$600</span></div>
+        <div class="brow"><span>Minus software expense</span><span class="amt">− $50</span></div>
+        <div class="brow"><span>Minus other business expenses</span><span class="amt">− $30</span></div>
+        <div class="brow total"><span>Business profit before tax</span><span class="amt">$520</span></div>
+      </div>
+      <div class="formula">Business Profit = Revenue − Business Expenses</div>
+    </div>
+    <div>
+      <div class="card" style="margin-bottom:14px"><h3>Revenue</h3><p style="margin:0;color:var(--sec)">Money received from selling products or services.</p></div>
+      <div class="card" style="margin-bottom:14px"><h3>Expenses</h3><p style="margin:0;color:var(--sec)">Costs associated with operating a business.</p></div>
+      <div class="card"><h3>Profit</h3><p style="margin:0;color:var(--sec)">Money remaining after business expenses are deducted.</p></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <h3>Flexibility — and responsibility</h3>
+    <p style="color:var(--sec)">Self-employment can offer flexibility and independence, but income may be less predictable. Self-employed individuals may need to manage:</p>
+    <ul class="tight" style="columns:2;column-gap:32px">
+      <li>Finding customers</li><li>Business expenses</li><li>Record keeping</li><li>Taxes</li><li>Financial risks</li>
+    </ul>
+    <p class="small">Tax rules determine which business expenses are deductible.</p>
+  </div>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>Making sales is not the same as making a profit.</p></div>
+</section>
+
+<section class="slide" data-title="What Is Active Income?" aria-label="Slide 6: Active income">
+  <p class="kicker">Active Income</p>
+  <h2>What Is Active Income?</h2>
+  <div class="formula" style="text-align:left;font-size:clamp(18px,2.6vw,23px)">Active income is income that generally requires your ongoing work, time, or effort.</div>
+  <div class="grid4">
+    <article class="card"><div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Shopping basket icon"><path d="M8 18h32l-4 20H12z" fill="#548E76"/><path d="M17 18l7-11 7 11" stroke="#142D42" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 25v8M24 25v8M30 25v8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></div><h3>Grocery store</h3><p class="small">Working shifts at a grocery store.</p></article>
+    <article class="card"><div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Book icon"><path d="M24 12c-4-3-9-4-15-3v28c6-1 11 0 15 3 4-3 9-4 15-3V9c-6-1-11 0-15 3z" fill="#2E6FA7"/><path d="M24 12v28" stroke="#fff" stroke-width="3"/></svg></div><h3>Tutoring</h3><p class="small">Tutoring another student.</p></article>
+    <article class="card"><div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Website icon"><rect x="7" y="9" width="34" height="30" rx="4" fill="#142D42"/><rect x="7" y="9" width="34" height="8" rx="4" fill="#B18B48"/><path d="M18 23l-5 5 5 5M30 23l5 5-5 5" stroke="#BFD2E2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Web design</h3><p class="small">Designing a website for a customer.</p></article>
+    <article class="card"><div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Professional icon"><circle cx="24" cy="16" r="8" fill="#F2C49B"/><path d="M8 42q3-14 16-14t16 14z" fill="#3E6E5B"/><path d="M24 30v12" stroke="#fff" stroke-width="3"/></svg></div><h3>Professions</h3><p class="small">Working as a nurse or engineer.</p></article>
+  </div>
+  <div class="flow" aria-label="Time plus skills plus work leads to income">
+    <div class="flow-box"><div class="fb-label">Time</div><div style="font-size:30px">🕐</div></div><div class="flow-op">+</div>
+    <div class="flow-box"><div class="fb-label">Skills</div><div style="font-size:30px">🛠</div></div><div class="flow-op">+</div>
+    <div class="flow-box"><div class="fb-label">Work</div><div style="font-size:30px">💪</div></div><div class="flow-op">→</div>
+    <div class="flow-box highlight"><div class="fb-label">Income</div><div style="font-size:30px">💵</div></div>
+  </div>
+  <div class="card">
+    <h3>Emma earns $18 per hour — more hours, more gross pay</h3>
+    <div class="barchart" role="img" aria-label="Bar chart: at 18 dollars per hour, 5 hours earns 90 dollars, 10 hours earns 180 dollars, 15 hours earns 270 dollars, and 20 hours earns 360 dollars">
+      <div class="bar-col"><span class="bar-val">$90</span><div class="bar" style="height:25%"></div></div>
+      <div class="bar-col"><span class="bar-val">$180</span><div class="bar" style="height:50%"></div></div>
+      <div class="bar-col"><span class="bar-val">$270</span><div class="bar" style="height:75%"></div></div>
+      <div class="bar-col"><span class="bar-val">$360</span><div class="bar" style="height:100%;background:var(--dgreen)"></div></div>
+    </div>
+    <div class="bar-labels"><span>5 hours</span><span>10 hours</span><span>15 hours</span><span>20 hours</span></div>
+  </div>
+  <p style="margin-top:16px;color:var(--sec)">Many people depend primarily on active income. Not all active income is calculated hourly, though — salary and project-based income can also be active income, because they still depend on your ongoing work.</p>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>Active income generally depends on continuing to work.</p></div>
+</section>
+
+<section class="slide" data-title="What Is Passive Income?" aria-label="Slide 7: Passive income">
+  <p class="kicker">Passive Income</p>
+  <h2>What Is Passive Income?</h2>
+  <div class="formula" style="text-align:left;font-size:clamp(17px,2.4vw,21px)">Passive income is income that does not require the same level of ongoing work as traditional employment, although it often requires money, effort, or preparation in advance.</div>
+  <div class="grid3">
+    <article class="card"><div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Piggy bank icon"><ellipse cx="24" cy="28" rx="16" ry="12" fill="#548E76"/><circle cx="36" cy="25" r="2.4" fill="#142D42"/><path d="M14 18q2-6 8-6" stroke="#B18B48" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="24" cy="10" r="6" fill="#B18B48"/><text x="24" y="15" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">$</text></svg></div>
+      <h3>1. Savings Interest</h3><p style="color:var(--sec)">A savings account may pay interest on deposited money.</p></article>
+    <article class="card"><div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Dividend chart icon"><rect x="9" y="26" width="8" height="14" rx="2" fill="#2E6FA7"/><rect x="20" y="18" width="8" height="22" rx="2" fill="#548E76"/><rect x="31" y="10" width="8" height="30" rx="2" fill="#B18B48"/></svg></div>
+      <h3>2. Investment Dividends</h3><p style="color:var(--sec)">Some companies distribute part of their profits to shareholders. Dividends are <b>not guaranteed</b> and may be reduced or cancelled.</p></article>
+    <article class="card"><div class="icon-badge"><svg viewBox="0 0 48 48" role="img" aria-label="Music note icon"><path d="M19 36V13l20-5v22" stroke="#142D42" stroke-width="3.5" fill="none" stroke-linejoin="round"/><circle cx="14" cy="37" r="6" fill="#B18B48"/><circle cx="34" cy="31" r="6" fill="#548E76"/></svg></div>
+      <h3>3. Royalties</h3><p style="color:var(--sec)">A creator may receive payments when previously created work is licensed or sold. Royalties may be unpredictable.</p></article>
+  </div>
+  <div class="grid2" style="margin-top:18px">
+    <div class="card">
+      <h3>An illustrative example</h3>
+      <div class="breakdown" style="border:none;padding:0">
+        <div class="brow"><span>Initial savings</span><span class="amt">$1,000</span></div>
+        <div class="brow"><span>Hypothetical annual interest rate</span><span class="amt">3%</span></div>
+        <div class="brow total"><span>Interest after one year</span><span class="amt">$30</span></div>
+      </div>
+      <p class="calc-line">$1,000 × 3% <span class="eq">= $30</span></p>
+      <p class="small">This assumes the balance and interest rate remain unchanged throughout the year, and ignores compounding, taxes, and fees.</p>
+    </div>
+    <div class="note" style="align-self:start">
+      <h3 style="color:#7A5C22;font-size:22px">“Passive does not mean effortless.”</h3>
+      <p style="color:var(--sec);margin-bottom:4px">Passive income may require:</p>
+      <ul class="tight"><li>Initial capital</li><li>Time and preparation</li><li>Knowledge</li><li>Ongoing maintenance</li><li>Acceptance of financial risk</li></ul>
+      <p class="small">Even rental property — often called “passive” — may require substantial management and expenses.</p>
+    </div>
+  </div>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>Passive income can reduce the direct connection between working hours and earnings, but it is not free money.</p></div>
+</section>
+
+<section class="slide" data-title="Two Different Ways to Earn Money" aria-label="Slide 8: Active versus passive income">
+  <p class="kicker">Active vs. Passive Income</p>
+  <h2>Two Different Ways to Earn Money</h2>
+  <div class="grid2">
+    <article class="card" style="border-top:6px solid var(--blue)">
+      <h3 style="font-size:23px">Active Income</h3>
+      <p class="formula" style="margin:12px 0">Work → Earnings</p>
+      <p><b>Main resource:</b> time, labour, and skills.</p>
+      <p><b>Examples:</b> employment, tutoring, freelance projects.</p>
+      <p><b>Typical characteristics:</b> requires ongoing work.</p>
+      <p><b>Potential limitations:</b> time and energy are limited.</p>
+    </article>
+    <article class="card" style="border-top:6px solid var(--gold)">
+      <h3 style="font-size:23px">Passive Income</h3>
+      <p class="formula" style="margin:12px 0;background:var(--softgold)">Capital or Previous Work → Potential Future Earnings</p>
+      <p><b>Main resource:</b> existing capital, assets, or previously completed work.</p>
+      <p><b>Examples:</b> interest, dividends, and certain royalties.</p>
+      <p><b>Typical characteristics:</b> may continue without the same level of daily work.</p>
+      <p><b>Potential limitations:</b> may require initial investment and involve risk or ongoing costs.</p>
+    </article>
+  </div>
+  <div class="note note-blue" style="margin-top:18px">
+    <h3>Some income combines both</h3>
+    <p style="margin:0;color:var(--sec)">A business owner may receive income from a business but still spend significant time managing it — part active, part passive. <b>Neither type is automatically better;</b> each has different requirements, risks, and opportunities.</p>
+  </div>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>Different income sources have different requirements, risks, and opportunities.</p></div>
+</section>
+
+<section class="slide" data-title="Why Is Your Paycheque Smaller Than Expected?" aria-label="Slide 9: Gross pay versus net pay">
+  <p class="kicker">Gross Pay vs. Net Pay</p>
+  <h2>Why Is Your Paycheque Smaller Than Expected?</h2>
+  <p class="lead">Two terms explain the difference between what you earn and what lands in your bank account.</p>
+  <div class="grid2">
+    <article class="card"><span class="tag" style="background:var(--softblue);color:var(--blue)">Gross Pay</span>
+      <p style="font-size:18px;margin-bottom:0">The amount earned from employment <b>before</b> payroll deductions.</p></article>
+    <article class="card"><span class="tag">Net Pay</span>
+      <p style="font-size:18px;margin-bottom:0">The amount remaining <b>after</b> payroll deductions — also known as <b>take-home pay</b>.</p></article>
+  </div>
+  <div class="flow" aria-label="Gross pay of 1000 dollars minus 200 dollars of deductions equals 800 dollars net pay">
+    <div class="flow-box"><div class="fb-label">Gross Pay</div><div class="fb-amt">$1,000</div></div>
+    <div class="flow-op">−</div>
+    <div class="flow-box minus"><div class="fb-label">Payroll Deductions</div><div class="fb-amt">$200</div></div>
+    <div class="flow-op">=</div>
+    <div class="flow-box highlight"><div class="fb-label">Net Pay</div><div class="fb-amt" style="color:var(--dgreen)">$800</div></div>
+  </div>
+  <div class="formula">Net Pay = Gross Pay − Payroll Deductions</div>
+  <p style="color:var(--sec)">A person earning $1,000 in gross pay may receive less than $1,000 in their bank account. The difference may include income tax, CPP contributions, EI premiums, and other applicable deductions.</p>
+  <div class="note">
+    <p style="margin:0"><b>This is a fictional example</b>, not an actual payroll calculation. Also note: net pay is not necessarily the same as taxable income or net income reported on a Canadian tax return.</p>
+  </div>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>Your gross pay tells you what you earned before deductions. Your net pay tells you what remains after payroll deductions.</p></div>
+</section>
+
+<section class="slide" data-title="Reading Your First Pay Stub" aria-label="Slide 10: Understanding a Canadian pay stub">
+  <p class="kicker">Understanding a Canadian Pay Stub</p>
+  <h2>Reading Your First Pay Stub</h2>
+  <p class="lead">Here is a realistic but clearly fictional pay stub. Tap each term on the right to learn what it means.</p>
+  <div class="grid2">
+    <div>
+      <div class="stub" aria-label="Fictional pay stub for Emma Taylor at Example Café">
+        <div class="stub-head"><strong>Example Café</strong><span>Pay Stub · Fictional Example</span></div>
+        <div class="stub-body">
+          <div class="stub-grid">
+            <span>Employee: <b>Emma Taylor</b></span><span>Employer: <b>Example Café</b></span>
+            <span>Pay period: <b>Two weeks</b></span><span>Hourly rate: <b>$20.00</b></span>
+            <span>Hours worked: <b>50</b></span><span>50 × $20.00 = <b>$1,000.00</b></span>
+          </div>
+          <h4>Earnings</h4>
+          <div class="brow"><span>Regular pay</span><span class="amt">$1,000.00</span></div>
+          <div class="brow total" style="font-size:17px"><span>Gross pay</span><span class="amt">$1,000.00</span></div>
+          <h4>Illustrative Deductions</h4>
+          <div class="brow"><span>Income tax</span><span class="amt">$120.00</span></div>
+          <div class="brow"><span>CPP contributions</span><span class="amt">$60.00</span></div>
+          <div class="brow"><span>EI premiums</span><span class="amt">$20.00</span></div>
+          <div class="brow" style="font-weight:700"><span>Total deductions</span><span class="amt">$200.00</span></div>
+          <div class="brow total" style="background:var(--soft);margin:10px -12px -4px;padding:14px 12px;border-radius:10px"><span>Net pay (take-home)</span><span class="amt" style="color:var(--dgreen)">$800.00</span></div>
+        </div>
+      </div>
+      <h3 style="margin-top:20px">Where did the $1,000 go?</h3>
+      <div class="stackbar" role="img" aria-label="Stacked bar: net pay 80 percent, income tax 12 percent, CPP 6 percent, EI 2 percent">
+        <div style="width:80%;background:var(--dgreen)">Net Pay 80%</div>
+        <div style="width:12%;background:var(--blue)">12%</div>
+        <div style="width:6%;background:var(--gold)">6%</div>
+        <div style="width:2%;background:var(--navy2)"></div>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--dgreen)"></i>Net Pay 80%</span>
+        <span><i style="background:var(--blue)"></i>Income Tax 12%</span>
+        <span><i style="background:var(--gold)"></i>CPP 6%</span>
+        <span><i style="background:var(--navy2)"></i>EI 2%</span>
+      </div>
+    </div>
+    <div>
+      <details class="term"><summary>Income Tax</summary><p>Money withheld from employment pay toward federal and provincial or territorial income taxes.</p></details>
+      <details class="term"><summary>CPP — Canada Pension Plan</summary><p>A contributory public pension program that provides retirement and certain disability and survivor benefits. CPP contributions generally begin at age 18 when applicable employment and earnings conditions are met.</p></details>
+      <details class="term"><summary>EI — Employment Insurance</summary><p>A program that provides temporary financial support to eligible workers in certain circumstances.</p></details>
+      <details class="term"><summary>Other Deductions</summary><p>Some employees may also have deductions for workplace pensions, union dues, insurance, or other benefits.</p></details>
+      <div class="note">
+        <h3 style="color:#7A5C22">Important clarification</h3>
+        <p style="color:var(--sec);margin:6px 0">This example assumes Emma is <b>18</b> and works <b>outside Quebec</b>. Younger employees may not have CPP contributions, and Quebec has different payroll arrangements, including QPP.</p>
+        <p style="color:var(--sec);margin:6px 0">The deduction amounts are invented solely to explain pay stub structure — they are <b>not</b> actual CRA payroll deduction rates or calculations. Actual deductions depend on age, earnings, province or territory, tax credits, pay frequency, and other circumstances.</p>
+      </div>
+    </div>
+  </div>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>Always check your pay stub to understand what you earned, what was deducted, and what you received.</p></div>
+</section>
+
+<section class="slide" data-title="How Much Could You Earn?" aria-label="Slide 11: Interactive income calculator">
+  <p class="kicker">Interactive Income Calculator</p>
+  <h2>How Much Could You Earn?</h2>
+  <p class="lead">Move the sliders or type a number. Your gross income updates in real time.</p>
+  <div class="preset-row" role="group" aria-label="Preset scenarios">
+    <button class="preset" data-l0201-preset="18,8,40">Scenario A — Weekend Job<small>$18/hour · 8 hrs/week · 40 weeks</small></button>
+    <button class="preset" data-l0201-preset="20,35,8">Scenario B — Summer Job<small>$20/hour · 35 hrs/week · 8 weeks</small></button>
+    <button class="preset" data-l0201-preset="20,15,48">Scenario C — Regular Part-Time Job<small>$20/hour · 15 hrs/week · 48 weeks</small></button>
+    <button class="preset" id="l0201-resetCalc" style="border-color:var(--gold);color:#7A5C22">↺ Reset Calculator<small>Back to $18 · 15 hrs · 40 weeks</small></button>
+  </div>
+  <div class="calc-grid">
+    <div class="card">
+      <div class="ctl">
+        <label for="l0201-wageRange">Hourly Wage</label>
+        <div class="ctl-row">
+          <input type="range" id="l0201-wageRange" min="15" max="50" step="0.5" value="18" aria-label="Hourly wage slider">
+          <span class="numwrap">$<input type="number" id="l0201-wageNum" min="15" max="50" step="0.5" value="18" aria-label="Hourly wage in dollars"></span>
+        </div>
+        <div class="range-note"><span>$15.00</span><span>$50.00</span></div>
+      </div>
+      <div class="ctl">
+        <label for="l0201-hoursRange">Hours Worked per Week</label>
+        <div class="ctl-row">
+          <input type="range" id="l0201-hoursRange" min="1" max="40" step="1" value="15" aria-label="Hours worked per week slider">
+          <span class="numwrap"><input type="number" id="l0201-hoursNum" min="1" max="40" step="1" value="15" aria-label="Hours worked per week"> hrs</span>
+        </div>
+        <div class="range-note"><span>1 hour</span><span>40 hours</span></div>
+      </div>
+      <div class="ctl" style="margin-bottom:6px">
+        <label for="l0201-weeksRange">Working Weeks per Year</label>
+        <div class="ctl-row">
+          <input type="range" id="l0201-weeksRange" min="1" max="52" step="1" value="40" aria-label="Working weeks per year slider">
+          <span class="numwrap"><input type="number" id="l0201-weeksNum" min="1" max="52" step="1" value="40" aria-label="Working weeks per year"> wks</span>
+        </div>
+        <div class="range-note"><span>1 week</span><span>52 weeks</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="result-grid" aria-live="polite">
+        <div class="result-box"><div class="r-label">Weekly Gross</div><div class="r-amt" id="l0201-resWeekly">$270.00</div></div>
+        <div class="result-box annual"><div class="r-label">Annual Gross</div><div class="r-amt" id="l0201-resAnnual">$10,800.00</div></div>
+        <div class="result-box"><div class="r-label">Avg. Monthly Gross</div><div class="r-amt" id="l0201-resMonthly">$900.00</div></div>
+      </div>
+      <div class="card compare-bars">
+        <h3>What if you worked more hours?</h3>
+        <div class="cbar-row">
+          <div class="cbar-label"><span id="l0201-curLabel">At 15 hours/week</span><span id="l0201-curAmt">$10,800.00 / year</span></div>
+          <div class="cbar-track"><div class="cbar-fill" id="l0201-curBar" style="width:75%"></div></div>
+        </div>
+        <div class="cbar-row">
+          <div class="cbar-label"><span id="l0201-moreLabel">At 20 hours/week (+5)</span><span id="l0201-moreAmt">$14,400.00 / year</span></div>
+          <div class="cbar-track"><div class="cbar-fill more" id="l0201-moreBar" style="width:100%"></div></div>
+        </div>
+        <p class="small" id="l0201-compareNote" style="margin-bottom:0"></p>
+      </div>
+    </div>
+  </div>
+  <div class="note note-blue" style="margin-top:18px">
+    <p style="margin:0 0 8px"><b>Average monthly income is an annual average</b> — not a promise that the same amount will be received every month. All hourly rates here are hypothetical and are not statements about current Canadian minimum wage requirements.</p>
+    <p style="margin:0;color:var(--sec)">This calculator shows <b>gross</b> income only. It excludes income tax, CPP contributions, EI premiums, overtime, unpaid breaks, vacation pay, and other deductions — so it does not estimate take-home pay.</p>
+  </div>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>Your earning potential depends on your pay rate, working hours, and how consistently you work.</p></div>
+</section>
+
+<section class="slide" data-title="Not All Income Is Equally Predictable" aria-label="Slide 12: Why income stability matters">
+  <p class="kicker">Why Income Stability Matters</p>
+  <h2>Not All Income Is Equally Predictable</h2>
+  <p class="lead"><b>Worker A</b> receives $1,000 in gross income every month. <b>Worker B</b> receives a different amount each month. Over six months, both receive exactly the same total.</p>
+  <div class="card">
+    <div class="legend" style="margin-bottom:8px">
+      <span><i style="background:var(--blue)"></i>Worker A — steady</span>
+      <span><i style="background:var(--gold)"></i>Worker B — varies</span>
+      <span><i style="background:var(--red);height:4px;border-radius:2px;vertical-align:middle"></i>Hypothetical monthly commitments: $800</span>
+    </div>
+    <div class="chart-scroll"><div id="l0201-stabilityChart" role="img" aria-label="Grouped bar chart comparing Worker A, who earns 1000 dollars every month, with Worker B, whose monthly gross income varies from 400 to 1800 dollars, against an 800 dollar monthly commitments line"></div></div>
+    <div class="table-wrap" style="margin-top:14px">
+      <table class="l0201-stability-table">
+        <thead><tr><th scope="col">Month</th><th scope="col">Jan</th><th scope="col">Feb</th><th scope="col">Mar</th><th scope="col">Apr</th><th scope="col">May</th><th scope="col">Jun</th><th scope="col">Total</th></tr></thead>
+        <tbody>
+          <tr><th scope="row" style="background:var(--cream);color:var(--navy)">Worker A</th><td data-label="Jan">$1,000</td><td data-label="Feb">$1,000</td><td data-label="Mar">$1,000</td><td data-label="Apr">$1,000</td><td data-label="May">$1,000</td><td data-label="Jun">$1,000</td><td data-label="Total"><b>$6,000</b></td></tr>
+          <tr><th scope="row" style="background:var(--cream);color:var(--navy)">Worker B</th><td data-label="Jan">$1,400</td><td data-label="Feb">$600</td><td data-label="Mar">$1,800</td><td data-label="Apr">$400</td><td data-label="May">$1,200</td><td data-label="Jun">$600</td><td data-label="Total"><b>$6,000</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="text-align:center;font-weight:800;color:var(--navy);margin:14px 0 0">Both workers: $6,000 total over six months · $1,000 average per month</p>
+    <p class="small" style="text-align:center">Gross income is shown for comparison purposes. Actual spending decisions should be based on available after-tax cash.</p>
+  </div>
+  <div class="think">
+    <p>If both workers earn the same total amount, who may find it easier to plan regular expenses?</p>
+    <span style="color:var(--sec)">Worker A has more predictable income, so covering $800 in monthly commitments is straightforward. Worker B falls below $800 in three of the six months and may need to save more during high-income months to prepare for low-income months. Neither worker is necessarily wealthier or more successful.</span>
+  </div>
+  <div class="formula" style="text-align:left;font-size:clamp(16px,2.4vw,20px)">Income Stability: how consistent and predictable a person's income is over time.</div>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>How regularly you receive income can be just as important as how much you receive.</p></div>
+</section>
+
+<section class="slide" data-title="Investing in Yourself" aria-label="Slide 13: Your most valuable financial asset">
+  <p class="kicker">Your Most Valuable Financial Asset</p>
+  <h2>Investing in Yourself</h2>
+  <div class="formula" style="text-align:left;font-size:clamp(17px,2.5vw,21px)"><span style="color:var(--dgreen)">Human Capital:</span> the knowledge, skills, experience, health, and abilities that can help a person create value and earn income.</div>
+  <div class="pathway" aria-label="Development pathway: learning, skills, experience, opportunities, potential income">
+    <div class="path-step">📚 Learning</div><span class="path-arrow">→</span>
+    <div class="path-step">🛠 Skills</div><span class="path-arrow">→</span>
+    <div class="path-step">💼 Experience</div><span class="path-arrow">→</span>
+    <div class="path-step">🚪 Opportunities</div><span class="path-arrow">→</span>
+    <div class="path-step">💵 Potential Income</div>
+  </div>
+  <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr))">
+    <article class="card"><h3>1. Education</h3><p class="small" style="font-size:14.5px">Develop useful knowledge and qualifications.</p></article>
+    <article class="card"><h3>2. Practical Skills</h3><p class="small" style="font-size:14.5px">Learn technology, trades, design, communication, or other valuable skills.</p></article>
+    <article class="card"><h3>3. Work Experience</h3><p class="small" style="font-size:14.5px">Understand how workplaces operate and build professional experience.</p></article>
+    <article class="card"><h3>4. Adaptability</h3><p class="small" style="font-size:14.5px">Learn new skills as technology and industries change.</p></article>
+    <article class="card"><h3>5. Reliability</h3><p class="small" style="font-size:14.5px">Develop responsibility, teamwork, and good working habits.</p></article>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <h3>A practical example <span class="tag">Hypothetical</span></h3>
+    <p style="color:var(--sec)">Worker A earns $18 per hour. Worker B develops an additional skill and obtains a job paying $25 per hour. Both work 15 hours per week for 40 weeks.</p>
+    <div class="grid2">
+      <div class="note note-blue" style="text-align:center"><b>Worker A</b><p class="calc-line" style="font-size:22px">$18 × 15 × 40</p><p style="font-size:24px;font-weight:800;color:var(--blue);margin:0">= $10,800 / year</p></div>
+      <div class="note" style="text-align:center;background:var(--soft);border-color:#BCD2C6"><b>Worker B</b><p class="calc-line" style="font-size:22px">$25 × 15 × 40</p><p style="font-size:24px;font-weight:800;color:var(--dgreen);margin:0">= $15,000 / year</p></div>
+    </div>
+    <p style="text-align:center;font-size:19px;font-weight:800;color:var(--navy);margin:16px 0 4px">Difference: $4,200 in annual gross income</p>
+    <p class="small" style="text-align:center">A hypothetical example, not a prediction of actual wages.</p>
+  </div>
+  <p style="margin-top:16px;color:var(--sec)">Developing skills can improve earning opportunities, but higher earnings are <b>not guaranteed</b> — and education and training may require time and money. Consider the cost, quality, and usefulness of any education or training before committing to it.</p>
+  <div class="takeaway"><span class="tk-label">Key Takeaway</span><p>One of the most important investments you can make is developing your ability to create value.</p></div>
+</section>
+
+<section class="slide" data-title="What Have You Learned?" aria-label="Slide 14: Lesson review and knowledge check">
+  <p class="kicker">Lesson Review and Knowledge Check</p>
+  <h2>What Have You Learned?</h2>
+  <div class="review-grid">
+    <div class="review-card"><h3>💵 Income</h3><p>Money received from work, business, investments, or other sources.</p></div>
+    <div class="review-card"><h3>💪 Active Income</h3><p>Generally requires ongoing work.</p></div>
+    <div class="review-card"><h3>🌱 Passive Income</h3><p>May require less ongoing work but still involves resources and risk.</p></div>
+    <div class="review-card"><h3>🧾 Gross Pay</h3><p>Employment pay before deductions.</p></div>
+    <div class="review-card"><h3>🏦 Net Pay</h3><p>Employment pay remaining after payroll deductions.</p></div>
+    <div class="review-card"><h3>🎓 Human Capital</h3><p>Knowledge, skills, experience, health, and abilities that can support earning potential.</p></div>
+  </div>
+  <h3 style="font-size:24px">Knowledge Check — 5 Questions</h3>
+  <p class="lead" style="font-size:16.5px">Choose one answer for each question. You can change your answers before submitting.</p>
+  <form id="l0201-quiz-form" novalidate>
+  <div class="q-card" id="card-l0201-q1">
+    <fieldset>
+      <legend class="q-head"><span class="q-num" aria-hidden="true">1</span><span class="q-text">Which of the following is an example of active income?</span></legend>
+      <p class="q-missing" role="alert">This question still needs an answer.</p>
+      <div class="options">
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q1" value="A"><span class="opt-letter">A</span><span class="opt-text">Interest earned on savings.</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q1" value="B"><span class="opt-letter">B</span><span class="opt-text">Wages earned from working at a café.</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q1" value="C"><span class="opt-letter">C</span><span class="opt-text">Dividends received from shares.</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q1" value="D"><span class="opt-letter">D</span><span class="opt-text">Interest earned on a GIC.</span></span></label>
+      </div>
+    </fieldset>
+  </div>
+  <div class="q-card" id="card-l0201-q2">
+    <fieldset>
+      <legend class="q-head"><span class="q-num" aria-hidden="true">2</span><span class="q-text">Alex receives $600 from customers and pays $80 in business expenses. What is his business profit before tax?</span></legend>
+      <p class="q-missing" role="alert">This question still needs an answer.</p>
+      <div class="options">
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q2" value="A"><span class="opt-letter">A</span><span class="opt-text">$680</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q2" value="B"><span class="opt-letter">B</span><span class="opt-text">$600</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q2" value="C"><span class="opt-letter">C</span><span class="opt-text">$80</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q2" value="D"><span class="opt-letter">D</span><span class="opt-text">$520</span></span></label>
+      </div>
+    </fieldset>
+  </div>
+  <div class="q-card" id="card-l0201-q3">
+    <fieldset>
+      <legend class="q-head"><span class="q-num" aria-hidden="true">3</span><span class="q-text">Emma earns $1,000 in gross pay. Her total payroll deductions are $200. What is her net pay?</span></legend>
+      <p class="q-missing" role="alert">This question still needs an answer.</p>
+      <div class="options">
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q3" value="A"><span class="opt-letter">A</span><span class="opt-text">$800</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q3" value="B"><span class="opt-letter">B</span><span class="opt-text">$1,000</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q3" value="C"><span class="opt-letter">C</span><span class="opt-text">$1,200</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q3" value="D"><span class="opt-letter">D</span><span class="opt-text">$200</span></span></label>
+      </div>
+    </fieldset>
+  </div>
+  <div class="q-card" id="card-l0201-q4">
+    <fieldset>
+      <legend class="q-head"><span class="q-num" aria-hidden="true">4</span><span class="q-text">Which statement about passive income is most accurate?</span></legend>
+      <p class="q-missing" role="alert">This question still needs an answer.</p>
+      <div class="options">
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q4" value="A"><span class="opt-letter">A</span><span class="opt-text">Passive income never requires money or effort.</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q4" value="B"><span class="opt-letter">B</span><span class="opt-text">Passive income is always guaranteed.</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q4" value="C"><span class="opt-letter">C</span><span class="opt-text">Passive income may require initial capital, preparation, and ongoing management.</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q4" value="D"><span class="opt-letter">D</span><span class="opt-text">Passive income is always better than active income.</span></span></label>
+      </div>
+    </fieldset>
+  </div>
+  <div class="q-card" id="card-l0201-q5">
+    <fieldset>
+      <legend class="q-head"><span class="q-num" aria-hidden="true">5</span><span class="q-text">Two people earn the same total income over six months. One receives regular monthly pay, while the other&rsquo;s income changes significantly each month. Which statement is most accurate?</span></legend>
+      <p class="q-missing" role="alert">This question still needs an answer.</p>
+      <div class="options">
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q5" value="A"><span class="opt-letter">A</span><span class="opt-text">The person with irregular income is always wealthier.</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q5" value="B"><span class="opt-letter">B</span><span class="opt-text">The person with regular income may find monthly financial planning easier.</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q5" value="C"><span class="opt-letter">C</span><span class="opt-text">Both people will always have identical financial situations.</span></span></label>
+        <label class="option"><span class="opt-body"><input type="radio" name="l0201-q5" value="D"><span class="opt-letter">D</span><span class="opt-text">The person with irregular income does not need savings.</span></span></label>
+      </div>
+    </fieldset>
+  </div>
+  <div class="submit-zone">
+    <div class="submit-error" id="l0201-submitError" role="alert"></div>
+    <button class="btn btn-primary no-print" type="button" id="l0201-submitBtn" style="font-size:17px;padding:15px 36px">Submit Answers</button>
+  </div>
+  </form>
+</section>
+
+<section class="slide" data-title="Lesson Complete!" aria-label="Slide 15: Lesson complete">
+  <p class="kicker">Lesson 02.01 — Where Does Your Money Come From?</p>
+  <h2>Lesson Complete! 🎉</h2>
+  <div id="l0201-resultsPending" class="not-done">
+    <p><strong>Assessment Not Completed</strong></p>
+    <p>Complete the five-question knowledge check on the previous slide to see your score and explanations.</p>
+    <button class="btn btn-primary no-print" type="button" id="l0201-goQuizBtn" data-goto="14">Go to Knowledge Check</button>
+  </div>
+  <div id="l0201-resultsBody" hidden>
+    <div class="score-hero">
+      <div class="score-ring">
+        <div class="score-big"><span id="l0201-scoreNum">0</span> <small>/ 5</small></div>
+        <div class="score-pct" id="l0201-scorePct">0%</div>
+      </div>
+      <div class="score-msg">
+        <h3 id="l0201-scoreHeadline">Your Score</h3>
+        <p id="l0201-scoreMessage"></p>
+      </div>
+    </div>
+    <h3 style="font-size:22px;margin:24px 0 6px">Question-by-Question Results</h3>
+    <div id="l0201-reviewList"></div>
+  </div>
+  <div class="grid2" style="margin-top:20px">
+    <div class="card">
+      <h3>Key Takeaways</h3>
+      <ol style="margin:8px 0;padding-left:22px;color:var(--sec)">
+        <li style="margin:7px 0">Income can come from different sources.</li>
+        <li style="margin:7px 0">Business revenue is not the same as business profit.</li>
+        <li style="margin:7px 0">Passive income is not effortless or guaranteed.</li>
+        <li style="margin:7px 0">Gross pay and net pay are different.</li>
+        <li style="margin:7px 0">Income stability affects financial planning.</li>
+        <li style="margin:7px 0">Developing human capital can improve future earning opportunities.</li>
+      </ol>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+        <button class="btn btn-navy no-print" type="button" id="l0201-reviewLessonBtn">Review Lesson</button>
+        <button class="btn btn-outline no-print" type="button" id="l0201-retryBtn">Retry Assessment</button>
+        <button class="btn btn-navy no-print" type="button" id="l0201-restartBtn2">Restart Lesson</button>
+      </div>
+    </div>
+    <div>
+      <div class="card l0201-next" style="background:var(--navy);color:#fff;border:none;margin-bottom:18px">
+        <p class="kicker" style="color:var(--gold)">Coming Up Next</p>
+        <h3 style="color:#fff;font-size:22px">Lesson 02.02 — Where Does Your Money Go?</h3>
+        <p style="margin:0 0 8px"><span class="tag" style="background:var(--gold);color:#fff">Coming Soon</span></p>
+        <p style="color:#DCE7F0;margin-bottom:0">You have learned where money comes from. Next, discover where it goes and how everyday spending affects your financial future.</p>
+      </div>
+      <div class="card">
+        <h3>Official Canadian Educational Sources</h3>
+        <ul class="refs" style="padding-left:20px;margin:8px 0">
+          <li>Financial Consumer Agency of Canada — <a href="https://www.canada.ca/en/financial-consumer-agency.html" target="_blank" rel="noopener">canada.ca/en/financial-consumer-agency.html</a></li>
+          <li>Canada Revenue Agency — <a href="https://www.canada.ca/en/revenue-agency.html" target="_blank" rel="noopener">canada.ca/en/revenue-agency.html</a></li>
+          <li>Government of Canada — Canada Pension Plan — <a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp.html" target="_blank" rel="noopener">canada.ca/en/services/benefits/publicpensions/cpp.html</a></li>
+          <li>Government of Canada — Employment Insurance — <a href="https://www.canada.ca/en/services/benefits/ei.html" target="_blank" rel="noopener">canada.ca/en/services/benefits/ei.html</a></li>
+          <li>Statistics Canada — <a href="https://www.statcan.gc.ca/" target="_blank" rel="noopener">statcan.gc.ca</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px"><b>Educational disclaimer:</b> All student characters, wages, business figures, interest rates, and payroll amounts used in this lesson are fictional or illustrative. All monetary amounts are in Canadian dollars. Actual earnings, payroll deductions, taxes, and investment income may vary.</p>
+</section>
+
+</main>
+<nav class="bottomnav no-print" aria-label="Page navigation">
+  <button class="navbtn prev-btn" type="button">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+    Previous
+  </button>
+  <div class="dots" role="group" aria-label="Go to page"></div>
+  <button class="navbtn next next-btn" type="button">
+    Next
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </button>
+</nav>
+<div class="lesson-jump no-print" aria-label="Move between lessons">
+  <button class="jump-btn" type="button" data-open-review>
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+    <span class="jt"><small>Previous Lesson</small>Module 01 — Comprehensive Review &amp; Assessment</span>
+  </button>
   <span class="jump-btn soon" aria-disabled="true">
-    <span class="jt"><small>Coming Up Next</small>Module 02 — Managing Your Money — Coming Soon</span>
+    <span class="jt"><small>Coming Up Next</small>Lesson 02.02 — Where Does Your Money Go? — Coming Soon</span>
   </span>
 </div>
 </div>
@@ -7366,7 +8189,11 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
       meta:"Beginner — Progressive · 15–20 minutes · 16 pages · 5 questions", status:"ready" },
     { id:"lesson-01-10", num:"01.10", title:"What Is the Difference Between Money and Wealth?",
       blurb:"Is having more money the same as being wealthier? Discover how assets, liabilities, income, spending and financial decisions shape your financial future.",
-      meta:"Beginner — Progressive · 15–20 minutes · 16 pages · 5 questions", status:"ready" }
+      meta:"Beginner — Progressive · 15–20 minutes · 16 pages · 5 questions", status:"ready" },
+    { id:"lesson-02-01", num:"02.01", title:"Where Does Your Money Come From?", module:2,
+      moduleTitle:"Module 02 — Managing Your Money",
+      blurb:"Understanding how people earn money and what they actually get to keep: income sources, wages and salary, gross and net pay, and reading a Canadian pay stub.",
+      meta:"Beginner — Progressive · 15–20 minutes · 15 pages · 5 questions", status:"ready" }
   ];
 
   var MESSAGES = {
@@ -7687,6 +8514,42 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
           options:{A:"A. $300.", B:"B. $500.", C:"C. $800.", D:"D. $1,200."},
           explanation:"Monthly cash surplus = $4,500 \u2212 $3,700 = $800. This amount represents the remaining cash under the stated monthly assumptions." }
       ]
+    },
+    "lesson-02-01": {
+      prefix:"l0201", quizFirstPage:14, resultsPage:15,
+      messages:{
+        5:"Excellent! You have demonstrated a strong understanding of income.",
+        4:"Great work! Review the question you missed.",
+        3:"Good progress. Review the concepts that need more practice.",
+        low:"Keep learning. Review the lesson and try the assessment again."
+      },
+      questions:[
+        { id:"l0201-q1", page:14, correct:"B",
+          question:"Which of the following is an example of active income?",
+          correctText:"B. Wages earned from working at a café.",
+          options:{A:"A. Interest earned on savings.", B:"B. Wages earned from working at a café.", C:"C. Dividends received from shares.", D:"D. Interest earned on a GIC."},
+          explanation:"Wages from a café job require ongoing work and are an example of active income." },
+        { id:"l0201-q2", page:14, correct:"D",
+          question:"Alex receives $600 from customers and pays $80 in business expenses. What is his business profit before tax?",
+          correctText:"D. $520",
+          options:{A:"A. $680", B:"B. $600", C:"C. $80", D:"D. $520"},
+          explanation:"Business profit equals revenue minus business expenses. $600 \u2212 $80 = $520." },
+        { id:"l0201-q3", page:14, correct:"A",
+          question:"Emma earns $1,000 in gross pay. Her total payroll deductions are $200. What is her net pay?",
+          correctText:"A. $800",
+          options:{A:"A. $800", B:"B. $1,000", C:"C. $1,200", D:"D. $200"},
+          explanation:"Net pay is gross pay minus payroll deductions. $1,000 \u2212 $200 = $800." },
+        { id:"l0201-q4", page:14, correct:"C",
+          question:"Which statement about passive income is most accurate?",
+          correctText:"C. Passive income may require initial capital, preparation, and ongoing management.",
+          options:{A:"A. Passive income never requires money or effort.", B:"B. Passive income is always guaranteed.", C:"C. Passive income may require initial capital, preparation, and ongoing management.", D:"D. Passive income is always better than active income."},
+          explanation:"Passive income may require capital, preparation, maintenance, and financial risk. It is not guaranteed or necessarily effortless." },
+        { id:"l0201-q5", page:14, correct:"B",
+          question:"Two people earn the same total income over six months. One receives regular monthly pay, while the other\u2019s income changes significantly each month. Which statement is most accurate?",
+          correctText:"B. The person with regular income may find monthly financial planning easier.",
+          options:{A:"A. The person with irregular income is always wealthier.", B:"B. The person with regular income may find monthly financial planning easier.", C:"C. Both people will always have identical financial situations.", D:"D. The person with irregular income does not need savings."},
+          explanation:"Predictable income can make it easier to plan regular expenses. Irregular income may require additional savings and careful cash flow management." }
+      ]
     }
   };
 
@@ -7795,7 +8658,7 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
       bar.setAttribute("aria-valuenow", this.current);
       count.textContent = "Page " + this.current + " of " + this.total;
       titleLive.textContent = this.slides[this.current - 1].getAttribute("data-title");
-      whereLine.innerHTML = "Module 01 — Understanding Money <span>· Lesson " + this.meta.num + " · " +
+      whereLine.innerHTML = (this.meta.moduleTitle || "Module 01 — Understanding Money") + " <span>· Lesson " + this.meta.num + " · " +
         escapeHtml(this.slides[this.current - 1].getAttribute("data-title")) + "</span>";
       live.textContent = "Lesson " + this.meta.num + ", page " + this.current + " of " + this.total + ": " +
         this.slides[this.current - 1].getAttribute("data-title");
@@ -7890,8 +8753,9 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
     this.el.scoreNum.textContent = score;
     this.el.scorePct.textContent = Math.round((score / qs.length) * 100) + "%";
     this.el.scoreHeadline.textContent = "Your Score: " + score + " / " + qs.length;
+    var msgs = this.data.messages || MESSAGES;
     this.el.scoreMessage.textContent = (score === 5 && this.data.message5) ? this.data.message5
-      : (score >= 3 ? MESSAGES[score] : MESSAGES.low);
+      : (score >= 3 ? msgs[score] : msgs.low);
     this.goTo(this.data.resultsPage);
   };
 
@@ -7914,6 +8778,7 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
     if (this.id === "lesson-01-08" && typeof resetSim0108 === "function") resetSim0108();
     if (this.id === "lesson-01-09" && typeof resetLesson109Tools === "function") resetLesson109Tools();
     if (this.id === "lesson-01-10" && typeof resetLesson0110Tools === "function") resetLesson0110Tools();
+    if (this.id === "lesson-02-01" && typeof resetLesson0201Tools === "function") resetLesson0201Tools();
     closeDrawer();
     this.goTo(1);
   };
@@ -9091,8 +9956,139 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
     }
   }
 
+
+  /* ---------- Lesson 02.01 tools: income calculator, stability chart,
+     repaired Submit Answers (direct click primary via the Lesson
+     engine, form submit fallback, duplicate-submit guard, answers
+     locked after submission until Retry/Restart). All identifiers
+     use the l0201- prefix so state stays isolated. ---------- */
+  function el0201(id){ return document.getElementById(id); }
+  function money0201(n){ return "$" + n.toLocaleString("en-CA", { minimumFractionDigits:2, maximumFractionDigits:2 }); }
+  function clamp0201(v, min, max, fallback){ v = parseFloat(v); if (!isFinite(v)) return fallback; return Math.min(max, Math.max(min, v)); }
+  var wageR0201 = el0201("l0201-wageRange"), wageN0201 = el0201("l0201-wageNum");
+  var hoursR0201 = el0201("l0201-hoursRange"), hoursN0201 = el0201("l0201-hoursNum");
+  var weeksR0201 = el0201("l0201-weeksRange"), weeksN0201 = el0201("l0201-weeksNum");
+  function calc0201(){
+    if (!wageR0201) return;
+    var wage = clamp0201(wageR0201.value, 15, 50, 18), hours = clamp0201(hoursR0201.value, 1, 40, 15), weeks = clamp0201(weeksR0201.value, 1, 52, 40);
+    var weekly = wage * hours, annual = weekly * weeks, monthly = annual / 12;
+    el0201("l0201-resWeekly").textContent = money0201(weekly);
+    el0201("l0201-resAnnual").textContent = money0201(annual);
+    el0201("l0201-resMonthly").textContent = money0201(monthly);
+    var moreHours = Math.min(40, hours + 5), moreAnnual = wage * moreHours * weeks;
+    var maxVal = Math.max(annual, moreAnnual, 1);
+    el0201("l0201-curLabel").textContent = "At " + hours + " hour" + (hours === 1 ? "" : "s") + "/week";
+    el0201("l0201-curAmt").textContent = money0201(annual) + " / year";
+    el0201("l0201-curBar").style.width = (annual / maxVal * 100) + "%";
+    el0201("l0201-moreAmt").textContent = money0201(moreAnnual) + " / year";
+    el0201("l0201-moreBar").style.width = (moreAnnual / maxVal * 100) + "%";
+    var note = el0201("l0201-compareNote");
+    if (hours >= 40){
+      el0201("l0201-moreLabel").textContent = "At 40 hours/week (maximum)";
+      note.textContent = "You have reached the calculator's maximum of 40 hours per week, so no additional-hours comparison is possible.";
+    } else if (hours > 35){
+      el0201("l0201-moreLabel").textContent = "At 40 hours/week (+" + (40 - hours) + ", capped at 40)";
+      note.textContent = "Adding 5 hours would exceed 40, so the comparison is capped at 40 hours per week — a difference of " + money0201(moreAnnual - annual) + " per year.";
+    } else {
+      el0201("l0201-moreLabel").textContent = "At " + moreHours + " hours/week (+5)";
+      note.textContent = "Working 5 more hours per week would add " + money0201(moreAnnual - annual) + " in annual gross income at this wage and schedule.";
+    }
+  }
+  function syncPair0201(range, num, min, max, step){
+    if (!range || !num) return;
+    range.addEventListener("input", function(){ num.value = range.value; calc0201(); });
+    num.addEventListener("input", function(){
+      var v = parseFloat(num.value);
+      if (isFinite(v)){ range.value = clamp0201(v, min, max, parseFloat(range.value)); calc0201(); }
+    });
+    num.addEventListener("change", function(){
+      var v = clamp0201(num.value, min, max, parseFloat(range.value));
+      v = Math.round(v / step) * step; v = clamp0201(v, min, max, v);
+      num.value = (step < 1 ? v.toFixed(2).replace(/\.?0+$/, "") : v); range.value = v; calc0201();
+    });
+  }
+  syncPair0201(wageR0201, wageN0201, 15, 50, 0.5);
+  syncPair0201(hoursR0201, hoursN0201, 1, 40, 1);
+  syncPair0201(weeksR0201, weeksN0201, 1, 52, 1);
+  function setCalc0201(w, h, wk){
+    wageR0201.value = w; wageN0201.value = w; hoursR0201.value = h; hoursN0201.value = h; weeksR0201.value = wk; weeksN0201.value = wk; calc0201();
+  }
+  document.querySelectorAll("[data-l0201-preset]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var p = b.getAttribute("data-l0201-preset").split(",").map(Number); setCalc0201(p[0], p[1], p[2]);
+    });
+  });
+  if (el0201("l0201-resetCalc")) el0201("l0201-resetCalc").addEventListener("click", function(){ setCalc0201(18, 15, 40); });
+  calc0201();
+
+  /* Income stability chart: Worker A $1,000/month; Worker B varies;
+     both total $6,000 over six months. $800 commitments line. */
+  (function(){
+    var host = el0201("l0201-stabilityChart");
+    if (!host) return;
+    var months = ["Jan","Feb","Mar","Apr","May","Jun"];
+    var A = [1000,1000,1000,1000,1000,1000], B = [1400,600,1800,400,1200,600];
+    var W = 760, H = 360, base = 310, top = 30, maxV = 2000, left = 58, right = 16;
+    var plotW = W - left - right, groupW = plotW / 6, barW = Math.min(38, groupW * 0.34);
+    function y(v){ return base - (v / maxV) * (base - top); }
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;display:block" aria-hidden="true">';
+    [0,500,1000,1500,2000].forEach(function(v){
+      s += '<line x1="' + left + '" y1="' + y(v) + '" x2="' + (W - right) + '" y2="' + y(v) + '" stroke="#DCE3E0" stroke-width="1"/>';
+      s += '<text x="' + (left - 8) + '" y="' + (y(v) + 4) + '" text-anchor="end" font-size="12" fill="#4A5B68">$' + v.toLocaleString() + '</text>';
+    });
+    months.forEach(function(m, i){
+      var cx = left + groupW * i + groupW / 2;
+      [[A[i], "#2E6FA7", cx - barW - 3], [B[i], "#B18B48", cx + 3]].forEach(function(bar){
+        s += '<rect x="' + bar[2] + '" y="' + y(bar[0]) + '" width="' + barW + '" height="' + (base - y(bar[0])) + '" rx="5" fill="' + bar[1] + '"/>';
+        s += '<text x="' + (bar[2] + barW / 2) + '" y="' + (y(bar[0]) - 6) + '" text-anchor="middle" font-size="11.5" font-weight="700" fill="#243746">$' + bar[0].toLocaleString() + '</text>';
+      });
+      s += '<text x="' + cx + '" y="' + (base + 22) + '" text-anchor="middle" font-size="13" font-weight="600" fill="#4A5B68">' + m + '</text>';
+    });
+    s += '<line x1="' + left + '" y1="' + y(800) + '" x2="' + (W - right) + '" y2="' + y(800) + '" stroke="#B94A48" stroke-width="2.5" stroke-dasharray="8 5"/>';
+    s += '<text x="' + (W - right) + '" y="' + (y(800) - 7) + '" text-anchor="end" font-size="12.5" font-weight="800" fill="#B94A48">Monthly commitments: $800</text>';
+    s += '<line x1="' + left + '" y1="' + base + '" x2="' + (W - right) + '" y2="' + base + '" stroke="#B9C6C0" stroke-width="2"/>';
+    s += "</svg>";
+    host.innerHTML = s;
+  })();
+
+  function resetLesson0201Tools(){
+    setCalc0201(18, 15, 40);
+    var root = document.getElementById("view-lesson-02-01");
+    if (root) root.querySelectorAll("details.term").forEach(function(d){ d.open = false; });
+  }
+
+  var lesson0201 = lessons["lesson-02-01"];
+  if (lesson0201){
+    var l0201Submitting = false;
+    var l0201EngineSubmit = lesson0201.submit;
+    var l0201EngineReset = lesson0201.resetAssessment;
+    function setQuizLocked0201(locked){
+      lesson0201.root.querySelectorAll('input[type="radio"]').forEach(function(r){ r.disabled = locked; });
+      el0201("l0201-submitBtn").disabled = locked;
+    }
+    lesson0201.submit = function(){
+      if (lesson0201.submitted || l0201Submitting) return;
+      l0201Submitting = true;
+      l0201EngineSubmit.call(lesson0201);
+      l0201Submitting = false;
+      if (lesson0201.submitted) setQuizLocked0201(true);
+    };
+    lesson0201.resetAssessment = function(){
+      l0201EngineReset.call(lesson0201);
+      setQuizLocked0201(false);
+    };
+    var l0201Form = el0201("l0201-quiz-form");
+    if (l0201Form){
+      l0201Form.addEventListener("submit", function(ev){
+        ev.preventDefault();
+        lesson0201.submit();
+      });
+    }
+  }
+
   /* ---------- Course home: lesson cards built from COURSE ---------- */
   var lessonList = document.getElementById("lessonList");
+  var lessonList02 = document.getElementById("lessonList02");
   COURSE.forEach(function(c){
     var card = document.createElement("article");
     card.className = "lesson-card" + (c.status === "soon" ? " soon" : "");
@@ -9113,7 +10109,7 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
     }
     html += "</div>";
     card.innerHTML = html;
-    lessonList.appendChild(card);
+    ((c.module === 2 && lessonList02) ? lessonList02 : lessonList).appendChild(card);
   });
 
   /* ---------- View switching ---------- */
@@ -9128,8 +10124,8 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
     contentsBtn.hidden = true;
     restartBtn.hidden = true;
     progressWrap.hidden = true;
-    whereLine.innerHTML = "Course Home <span>· Module 01 — Understanding Money</span>";
-    live.textContent = "Course home. Module 01: Understanding Money.";
+    whereLine.innerHTML = "Course Home <span>· Modules 01–02</span>";
+    live.textContent = "Course home. Module 01: Understanding Money. Module 02: Managing Your Money.";
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -9150,8 +10146,9 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  document.querySelectorAll("[data-open-lesson]").forEach(function(btn){
-    btn.addEventListener("click", function(){ openLesson(btn.getAttribute("data-open-lesson")); });
+  document.addEventListener("click", function(ev){
+    var btn = ev.target.closest ? ev.target.closest("[data-open-lesson]") : null;
+    if (btn) openLesson(btn.getAttribute("data-open-lesson"));
   });
   document.querySelectorAll("[data-open-home]").forEach(function(btn){
     btn.addEventListener("click", showHome);
@@ -9174,8 +10171,9 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
     live.textContent = "Module 01 Comprehensive Review and Assessment.";
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
-  document.querySelectorAll("[data-open-review]").forEach(function(btn){
-    btn.addEventListener("click", openReview);
+  document.addEventListener("click", function(ev){
+    var btn = ev.target.closest ? ev.target.closest("[data-open-review]") : null;
+    if (btn) openReview();
   });
   homeBtn.addEventListener("click", showHome);
   restartBtn.addEventListener("click", function(){ if (activeLesson) activeLesson.restart(); });
@@ -9189,7 +10187,7 @@ table.m01r-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.98
     courseDiv.className = "drawer-course";
     var homeLink = document.createElement("a");
     homeLink.href = "#";
-    homeLink.innerHTML = '<span class="n" aria-hidden="true">&#8962;</span><span><span class="t">Course Home</span><span class="s">All lessons in Module 01</span></span>';
+    homeLink.innerHTML = '<span class="n" aria-hidden="true">&#8962;</span><span><span class="t">Course Home</span><span class="s">All lessons in Modules 01–02</span></span>';
     homeLink.addEventListener("click", function(ev){ ev.preventDefault(); showHome(); });
     courseDiv.appendChild(homeLink);
     COURSE.forEach(function(c){
@@ -9628,7 +10626,7 @@ function m01rRenderResults(){
   /* Recommendations */
   html+="<h3 style='margin-top:1.8rem'>Recommended Lessons to Review</h3>";
   if(r.correct===30){
-    html+="<div class='m01r-example'><p style='margin:0'><strong>Excellent work! You answered all 30 questions correctly.</strong> You may continue to Module 02 when it becomes available.</p></div>";
+    html+="<div class='m01r-example'><p style='margin:0'><strong>Excellent work! You answered all 30 questions correctly.</strong> You are ready to continue to Lesson 02.01 — Where Does Your Money Come From?</p></div>";
   }else{
     html+="<div class='m01r-grid m01r-g2'>"+recs.map(function(a){
       return "<div class='m01r-card'><span class='m01r-pill "+(a.priority==="Priority Review"?"red":"gold")+"'>"+a.priority+"</span>"
@@ -9652,7 +10650,7 @@ function m01rRenderResults(){
     +"<li>Understanding the functions and value of money</li><li>Understanding purchasing power</li><li>Understanding inflation and deflation</li><li>Understanding basic monetary policy</li></ul></div>"
     +"<div class='m01r-card'><ul style='margin:0'><li>Understanding interest and compound growth</li><li>Understanding assets, liabilities and net worth</li><li>Recognizing the importance of responsible financial decisions</li></ul></div></div>"
     +"<div class='m01r-takeaway'><b>Remember</b>Financial progress does not begin with having a lot of money. It begins with understanding money and learning how to manage it wisely.</div>"
-    +"<div class='m01r-card' style='margin-top:1.2rem;text-align:center'><span class='m01r-pill gold'>Coming Soon</span><h3 style='margin-top:.6rem'>Module 02 — Managing Your Money</h3><p style='margin:0'>Learn how to manage income, control spending, create budgets, build emergency savings and develop responsible financial habits.</p></div>";
+    +"<div class='m01r-card' style='margin-top:1.2rem;text-align:center'><span class='m01r-pill gold'>Next Lesson · 02.01</span><h3 style='margin-top:.6rem'>Module 02 — Managing Your Money</h3><p>Learn how to manage income, control spending, create budgets, build emergency savings and develop responsible financial habits.</p><button type='button' class='m01r-btn' data-open-lesson='lesson-02-01'>Open Lesson 02.01 — Where Does Your Money Come From?</button></div>";
   html+='<div class="m01r-btnrow">'
     +'<button type="button" class="m01r-btn" data-review-answers="all">Review All Answers</button>'
     +actionButtons("")
